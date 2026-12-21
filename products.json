@@ -1,0 +1,22 @@
+[
+  {
+    "folder": "Rolex1",
+    "name": "Rolex Datejust 1991",
+    "details": "18кт желтое золото, Сталь.\n36мм.\nБез документов.",
+    "price": "6824",
+    "images": [
+      "Tovar/Rolex1/1.jpg",
+      "Tovar/Rolex1/2.jpg"
+    ]
+  },
+  {
+    "folder": "Rolex2",
+    "name": "Rolex Explorer 2002",
+    "details": "Сталь.\n36мм.\nБез документов.",
+    "price": "5960",
+    "images": [
+      "Tovar/Rolex2/1.jpg",
+      "Tovar/Rolex2/2.jpg"
+    ]
+  }
+]
